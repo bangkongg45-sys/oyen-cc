@@ -7,12 +7,14 @@ import crypto from 'node:crypto';
 const WEB = import.meta.dirname, INDUK = path.dirname(WEB);
 const manifest = fs.readFileSync(`${INDUK}/oyen-hp/AndroidManifest.xml`, 'utf8');
 const vHp = manifest.match(/versionName="([\d.]+)"/)[1];
+const vPrompter = fs.readFileSync(`${INDUK}/oyen-prompter/AndroidManifest.xml`, 'utf8').match(/versionName="([\d.]+)"/)[1];
 const vPc = JSON.parse(fs.readFileSync(`${INDUK}/oyen-desktop/package.json`, 'utf8')).version;
 
 // [penanda, asal, nama di website, tulisan tombol, versi]
 const FILE = [
   ['hp', `${INDUK}/oyen-hp/hasil/Oyen-${vHp}.apk`, `Oyen-${vHp}.apk`, 'Unduh APK', vHp],
   ['pc', `${INDUK}/oyen-desktop/dist/Oyen-Studio-Setup.exe`, `Oyen-Studio-Setup-${vPc}.exe`, 'Unduh installer', vPc],
+  ['prompter', `${INDUK}/oyen-prompter/hasil/Oyen-Prompter-${vPrompter}.apk`, `Oyen-Prompter-${vPrompter}.apk`, 'Unduh APK', vPrompter],
 ];
 
 let html = fs.readFileSync(`${WEB}/index.html`, 'utf8');

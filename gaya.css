@@ -82,6 +82,9 @@ svg [hidden] { display: none; }
 .hpnya { background: var(--oren); color: var(--malam); padding-left: max(5vw, 18px, calc((100vw - 1180px) / 2)) !important; }
 .pcnya { background: var(--kuning); color: var(--malam); padding-right: max(5vw, 18px, calc((100vw - 1180px) / 2)) !important; }
 .pcnya .btn.utama { background: var(--krem); }
+.promptnya { grid-column: 1 / -1; background: #7cc6c0; color: var(--malam); }
+.promptnya .dua { align-items: center; } .promptnya .btn.utama { background: var(--krem); }
+.contoh-prompter { display: block; width: min(260px, 70vw); margin: 0 auto; font-family: inherit; }
 .unduh p { font-size: 18px; max-width: 44ch; } .unduh .kecil { font-size: 15px; font-weight: 600; margin-top: 20px; }
 .unduh ul { list-style: none; padding: 0; margin: 22px 0 28px; font-weight: 700; }
 .unduh li { padding: 10px 0 10px 32px; position: relative; border-top: 2px solid rgba(43, 19, 8, .25); }
