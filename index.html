@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oyen CC</title>
+<meta name="description" content="Aplikasi gratis buat rekam dan live dari HP Android, plus panel OBS buat PC. Tanpa watermark, tanpa iklan, tanpa akun.">
+<meta name="theme-color" content="#ffb95f">
+<link rel="icon" href="oyen.svg">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+
+<!-- Potongan gambar yang dipakai berulang -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 330 92">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="huruf" stroke="#3a1a0b" stroke-width="24" d="M18 34L20 16L34 26M58 26L70 16L72 34M18 46Q18 28 36 28H54Q72 28 72 46V60Q72 78 54 78H36Q18 78 18 60ZM94 28L111 50L128 28M111 50V78M184 28H150V78H184M150 53H178M206 78V28L240 78V28"/>
+      <path stroke="#fff6e8" stroke-width="12" d="M18 34L20 16L34 26M58 26L70 16L72 34M18 46Q18 28 36 28H54Q72 28 72 46V60Q72 78 54 78H36Q18 78 18 60ZM94 28L111 50L128 28M111 50V78M184 28H150V78H184M150 53H178M206 78V28L240 78V28"/>
+      <path stroke="#3a1a0b" stroke-width="20" d="M290 44A13 13 0 1 0 290 64M320 44A13 13 0 1 0 320 64"/>
+      <path stroke="#ffd34f" stroke-width="9" d="M290 44A13 13 0 1 0 290 64M320 44A13 13 0 1 0 320 64"/>
+    </g>
+  </symbol>
+  <symbol id="game" viewBox="0 0 640 300">
+    <rect width="640" height="300" fill="#9fdcf2"/>
+    <circle cx="520" cy="62" r="34" fill="#fff3b8"/>
+    <path d="M0 210Q90 120 190 190T400 170T640 200V300H0Z" fill="#7cc6c0"/>
+    <path d="M0 240Q130 170 260 226T520 214T640 236V300H0Z" fill="#4da58c"/>
+    <path d="M0 262H250V300H0ZM310 246H470V300H310ZM530 262H640V300H530Z" fill="#7a4a2a"/>
+    <path d="M0 254H250V270H0ZM310 238H470V254H310ZM530 254H640V270H530Z" fill="#8bd05a"/>
+    <path d="M200 160H280V178H200Z" fill="#a5663a"/><path d="M200 154H280V164H200Z" fill="#8bd05a"/>
+    <g fill="#ffd34f" stroke="#3a1a0b" stroke-width="3"><circle cx="222" cy="134" r="10"/><circle cx="258" cy="134" r="10"/><circle cx="390" cy="196" r="10"/></g>
+    <!-- tikus pahlawan -->
+    <g stroke="#3a1a0b" stroke-width="3.5" stroke-linejoin="round"><circle cx="330" cy="188" r="10" fill="#d9c9e8"/><circle cx="352" cy="186" r="10" fill="#d9c9e8"/><rect x="322" y="192" width="38" height="40" rx="13" fill="#b39ccc"/><path d="M322 212L300 204L306 224Z" fill="#e2483c"/></g>
+    <circle cx="346" cy="208" r="3.5" fill="#3a1a0b"/>
+    <g fill="#e2483c" stroke="#3a1a0b" stroke-width="3"><path d="M24 30C14 18 32 12 36 22C40 12 58 18 48 30L36 42Z"/><path d="M64 30C54 18 72 12 76 22C80 12 98 18 88 30L76 42Z"/></g>
+  </symbol>
+</svg>
+
+<header class="hero" id="atas">
+  <nav aria-label="Bagian halaman">
+    <a href="#atas" class="logo" aria-label="Oyen CC, ke atas"><svg viewBox="0 0 330 92" aria-hidden="true"><use href="#logo"/></svg></a>
+    <a href="#layout">Layout</a><a href="#unduh">Unduh</a><a href="#pasang">Cara pasang</a><a href="#privasi">Privasi</a>
+  </nav>
+
+  <svg class="kampung" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="1010" cy="190" r="150" fill="#ffe08a"/>
+    <path d="M0 300L90 240L180 300V260L300 190L420 262V300L520 236L640 306V270L770 200L900 272V310L1010 250L1120 306V262L1240 196L1370 268L1440 240V420H0Z" fill="#f79a42"/>
+    <path d="M0 360L120 300L240 356L330 320L470 380L600 316L740 372L860 330L990 384L1130 318L1270 372L1440 312V420H0Z" fill="#e8761a"/>
+    <g transform="translate(130 24)" stroke="#a8480c" stroke-width="7" stroke-linecap="round" fill="none"><path d="M600 316V214M556 226H644M568 246H632M580 266H620"/></g>
+    <g class="sinyal" transform="translate(130 24)" stroke="#fff6e8" stroke-width="7" stroke-linecap="round" fill="none"><path d="M664 206Q682 226 664 246"/><path d="M686 190Q714 226 686 262"/></g>
+  </svg>
+
+  <div class="isi">
+    <div class="kata">
+      <h1>Rekam dan live dari HP. Tanpa watermark.</h1>
+      <p>Oyen buat kamu yang baru mulai ngonten dan modalnya cuma satu HP. Punya PC? Ada versinya juga. Dua-duanya gratis, tanpa iklan, tanpa akun.</p>
+      <div class="tombol">
+        <a class="btn utama" href="#unduh-hp">Unduh buat Android</a>
+        <a class="btn" href="#unduh-pc">Unduh buat Windows</a>
+      </div>
+      <p class="kecil">Masih versi percobaan. Kalau ada yang aneh, itu bukan salahmu.</p>
+    </div>
+
+    <div class="panggung">
+      <p class="bubble" id="omongan" aria-live="polite">HEH. Jangan cuma dilihatin, pencet aku!</p>
+      <button id="oyen" aria-label="Pencet Oyen">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs><clipPath id="badan"><path d="M78 44H122A34 34 0 0 1 156 78V156A34 34 0 0 1 122 190H78A34 34 0 0 1 44 156V78A34 34 0 0 1 78 44Z"/></clipPath></defs>
+          <g class="ekor" fill="none" stroke-linecap="round"><path d="M42 162C12 142 52 104 30 64" stroke="#4A2412" stroke-width="20"/><path d="M42 162C12 142 52 104 30 64" stroke="#E8761A" stroke-width="13"/></g>
+          <path d="M54 70L50 18L90 48ZM146 70L150 18L110 48Z" fill="#E8761A" stroke="#4A2412" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M60 56L58 32L76 46ZM140 56L142 32L124 46Z" fill="#ffb7a0"/>
+          <g clip-path="url(#badan)">
+            <path d="M40 40H160V194H40Z" fill="#F58A2E"/>
+            <path d="M46 124H154V194H46Z" fill="#FFF0D2"/>
+            <path d="M40 40H62Q54 120 74 194H40Z" fill="#4A2412" opacity=".16"/>
+          </g>
+          <path d="M78 44H122A34 34 0 0 1 156 78V156A34 34 0 0 1 122 190H78A34 34 0 0 1 44 156V78A34 34 0 0 1 78 44Z" fill="none" stroke="#4A2412" stroke-width="4"/>
+          <path d="M100 48V62M86 49V58M114 49V58" fill="none" stroke="#9C3F08" stroke-width="5" stroke-linecap="round"/>
+          <g class="melek">
+            <g fill="#FFE867" stroke="#4A2412" stroke-width="4"><circle cx="78" cy="88" r="15"/><circle cx="122" cy="88" r="15"/></g>
+            <g id="pupil" fill="#2B1308"><ellipse cx="78" cy="89" rx="4.5" ry="9"/><ellipse cx="122" cy="89" rx="4.5" ry="9"/></g>
+            <path d="M60 72L92 83M108 83L140 72" fill="none" stroke="#4A2412" stroke-width="7" stroke-linecap="round"/>
+          </g>
+          <g class="merem" fill="none" stroke="#4A2412" stroke-width="5" stroke-linecap="round"><path d="M65 88Q78 99 91 88M109 88Q122 99 135 88"/></g>
+          <path d="M95 107H105L100 113Z" fill="#D9534A"/>
+          <path d="M80 120Q106 134 128 114" fill="none" stroke="#4A2412" stroke-width="4" stroke-linecap="round"/>
+          <path d="M114 123L119 134L124 119Z" fill="#fff" stroke="#4A2412" stroke-width="2" stroke-linejoin="round"/>
+          <g fill="#FFF0D2" stroke="#4A2412" stroke-width="4"><ellipse cx="76" cy="190" rx="17" ry="8"/><ellipse cx="124" cy="190" rx="17" ry="8"/></g>
+        </svg>
+      </button>
+      <button class="btn rekam" id="rekam" aria-pressed="false"><i></i><span>Coba rekam</span></button>
+    </div>
+  </div>
+  <div class="genteng" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="band layout" id="layout">
+  <div class="dalam">
+    <div class="judul">
+      <h2>Hiasannya cuma penonton yang lihat</h2>
+      <p>Chat, QR sawer, dan nama ditempel ke videonya, bukan ke layarmu. Jadi musuhnya tetap kelihatan. Coba nyalakan dan matikan:</p>
+    </div>
+    <div class="pilihan" role="group" aria-label="Isi layout">
+      <button class="cip" data-l="nama" aria-pressed="true">Nama</button>
+      <button class="cip" data-l="chat" aria-pressed="true">Kotak chat</button>
+      <button class="cip" data-l="qr" aria-pressed="true">QR sawer</button>
+      <button class="cip" data-l="gambar" aria-pressed="false">Gambar</button>
+    </div>
+    <div class="dua-layar">
+      <figure>
+        <div class="hp"><svg viewBox="0 0 640 300" role="img" aria-label="Layar HP kamu: cuma game"><use href="#game"/></svg></div>
+        <figcaption><b>Di HP kamu</b> Game doang, gak ada yang nutupin.</figcaption>
+      </figure>
+      <figure>
+        <div class="tonton"><svg viewBox="0 0 640 300" role="img" aria-label="Yang dilihat penonton: game dengan hiasan">
+          <use href="#game"/>
+          <g id="l-nama"><rect x="14" y="252" width="176" height="36" rx="18" fill="#e8761a" stroke="#3a1a0b" stroke-width="3"/><text x="102" y="276" text-anchor="middle" font-size="18" font-weight="800" fill="#2b1308">@namakamu</text></g>
+          <g id="l-chat"><rect x="432" y="14" width="194" height="136" rx="14" fill="#2b1308" opacity=".86"/>
+            <g font-size="14" fill="#fff6e8"><text x="446" y="42"><tspan fill="#ffb95f" font-weight="800">Raka</tspan> halo bang!</text><text x="446" y="66"><tspan fill="#ffb95f" font-weight="800">Nina</tspan> baru mampir nih</text><text x="446" y="90"><tspan fill="#ffb95f" font-weight="800">Budi</tspan> AWAS LUBANG</text></g>
+            <rect x="442" y="104" width="174" height="34" rx="8" fill="#ffd34f"/><text x="452" y="126" font-size="14" font-weight="800" fill="#2b1308">Rp10.000 semangat!</text></g>
+          <g id="l-qr"><rect x="530" y="166" width="96" height="120" rx="12" fill="#fff" stroke="#3a1a0b" stroke-width="3"/><g id="kotak-qr" fill="#2b1308"></g><text x="578" y="279" text-anchor="middle" font-size="13" font-weight="800" fill="#2b1308">Sawer sini</text></g>
+          <g id="l-gambar" hidden><svg x="104" y="8" width="84" height="84" viewBox="0 0 200 200"><image href="oyen.svg" width="200" height="200"/></svg></g>
+        </svg></div>
+        <figcaption><b>Yang penonton lihat</b> Isinya contoh, bisa kamu ganti dan geser.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="unduh" id="unduh">
+  <article class="hpnya" id="unduh-hp">
+    <h2>Oyen buat HP</h2>
+    <p>Rekam game atau live dari satu HP. Oyen tidur selama kamu main, biar HP-nya ringan.</p>
+    <ul>
+      <li>Rekaman langsung masuk Galeri</li>
+      <li>Live ke YouTube atau TikTok, satu tujuan tiap live</li>
+      <li>Template layout, teks, gambar, dan QR</li>
+      <li>Chat YouTube tampil di video</li>
+      <li>Internet putus? Live-nya disambung lagi otomatis</li>
+    </ul>
+    <!--hp--><a class="btn utama" href="unduh/Oyen-0.5.apk" download>Unduh APK <small>versi 0.5, 77 KB</small></a>
+    <details class="sidik"><summary>Sidik jari file (SHA-256)</summary><code>3907c743b37441b0206a2d8dfb0a419bdd7aa8665e7d103f5b43d4bb2fbe0851</code></details><!--/hp-->
+    <p class="kecil">Butuh Android 10 ke atas. Belum ada buat iPhone.</p>
+  </article>
+  <article class="pcnya" id="unduh-pc">
+    <h2>Oyen Studio buat PC</h2>
+    <p>Panel buat OBS. HP-mu jadi remote, jadi gak perlu alt-tab di tengah war.</p>
+    <ul>
+      <li>Scene dan overlay OBS dibuatkan sekali klik</li>
+      <li>Pindah scene dan mute dari HP</li>
+      <li>Chat YouTube melayang di atas game</li>
+      <li>Sticker, soundboard, timer, hitung mundur</li>
+      <li>Tombol MOMEN! buat menandai bahan klip</li>
+    </ul>
+    <!--pc--><a class="btn utama" href="unduh/Oyen-Studio-Setup-0.1.0.exe" download>Unduh installer <small>versi 0.1.0, 41 MB</small></a>
+    <details class="sidik"><summary>Sidik jari file (SHA-256)</summary><code>5038b84cc28bc63e735b92f4446c43f778ecc3c61d7ce68cce6508b5321fb0fe</code></details><!--/pc-->
+    <p class="kecil">Butuh Windows 10/11 64-bit dan OBS Studio 28 ke atas.</p>
+  </article>
+</section>
+
+<section class="band pasang" id="pasang">
+  <div class="dalam">
+    <h2>Cara pasang</h2>
+    <div class="dua">
+      <div>
+        <h3>Di Android</h3>
+        <ol>
+          <li><b>Unduh APK-nya</b> lewat tombol di atas, lalu buka filenya.</li>
+          <li><b>Izinkan browser memasang aplikasi</b> kalau Android memintanya. Habis itu boleh dimatikan lagi.</li>
+          <li><b>Pilih Rekam atau Live.</b> Izin mic diminta di sini, karena Android memakai izin itu juga buat suara game.</li>
+          <li><b>Tes satu menit dulu</b> sebelum live beneran.</li>
+        </ol>
+        <p class="awas"><b>HP-nya menolak?</b> Jangan matikan Play Protect. Kabari orang yang ngasih link ini, sebutkan tipe HP dan tulisan yang muncul.</p>
+      </div>
+      <div>
+        <h3>Di Windows</h3>
+        <ol>
+          <li><b>Klik dua kali installernya.</b> Gak perlu hak admin.</li>
+          <li><b>Nyalakan WebSocket di OBS:</b> Tools, WebSocket Server Settings, centang Enable WebSocket server.</li>
+          <li><b>Buka Oyen Studio</b> dan catat PIN-nya. Itu buat masuk dari HP.</li>
+          <li><b>Ikuti kartu "Mulai di sini".</b> Cuma empat langkah.</li>
+        </ol>
+        <p class="awas"><b>Muncul "Windows protected your PC"?</b> Aplikasinya belum punya sertifikat berbayar. Kalau kamu unduh dari halaman ini, klik More info, lalu Run anyway.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band privasi" id="privasi">
+  <div class="dalam dua">
+    <div>
+      <h2>Oyen kepo, tapi gak nyatet</h2>
+      <p>Gak ada iklan, pelacak, analitik, atau akun. Halaman ini juga gak pakai cookie.</p>
+    </div>
+    <dl>
+      <dt>Rekaman</dt><dd>Cuma ada di HP kamu.</dd>
+      <dt>Kunci stream dan password</dt><dd>Disimpan di perangkatmu sendiri. Jangan dikasih ke siapa pun, termasuk yang ngaku admin.</dd>
+      <dt>Internet</dt><dd>Aplikasi HP memakainya waktu kamu live. Versi PC memakainya buat chat YouTube, dan buat donasi Tako kalau kamu nyalakan.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band tanya" id="tanya">
+  <div class="dalam">
+    <h2>Yang sering ditanya</h2>
+    <details><summary>Beneran gratis? Nanti ada versi bayarnya?</summary><p>Gratis. Oyen dibuat buat bantu teman-teman yang baru mulai, bukan buat jualan. Watermark juga gak bakal ada.</p></details>
+    <details><summary>Bisa live di TikTok?</summary><p>Bisa dari versi HP, asal akunmu sudah dikasih akses stream key oleh TikTok. Kuncinya ambil dari halaman resmi TikTok, jangan dari situs pembuat kunci. Chat TikTok belum tampil di layout.</p></details>
+    <details><summary>Live habis kuota berapa?</summary><p>Kira-kira 0,7 GB per jam di pilihan Hemat dan 1,4 GB per jam di Seimbang.</p></details>
+    <details><summary>Notifikasi WA ikut kelihatan penonton?</summary><p>Bisa, kalau yang dibagikan seluruh layar. Nyalakan Jangan Ganggu dulu. Di Android 14 ke atas kamu bisa membagikan satu aplikasi saja.</p></details>
+    <details><summary>Kenapa gak ada di Play Store?</summary><p>Oyen dibagikan langsung lewat halaman ini. Jadi unduhnya dari sini saja, jangan dari situs lain yang ngaku-ngaku.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="dalam">
+    <svg class="logo" viewBox="0 0 330 92" role="img" aria-label="Oyen CC"><use href="#logo"/></svg>
+    <p>Dibuat buat teman-teman yang baru mulai. Oyen cuma numpang tidur.</p>
+    <a href="#atas">Balik ke atas</a>
+  </div>
+</footer>
+<script src="oyen.js"></script>
+</body>
+</html>

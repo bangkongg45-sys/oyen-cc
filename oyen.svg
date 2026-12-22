@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<!-- Oyen Roti, digambar sendiri. Bentuknya sama dengan aplikasi HP (oyen-hp/res/drawable/oyen.xml). -->
+<path d="M42 162C12 142 52 104 30 64" fill="none" stroke="#4A2412" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 162C12 142 52 104 30 64" fill="none" stroke="#E8761A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 70L50 18L90 48ZM146 70L150 18L110 48Z" fill="#E8761A" stroke="#4A2412" stroke-width="4" stroke-linejoin="round"/>
+<path d="M78 44H122A34 34 0 0 1 156 78V156A34 34 0 0 1 122 190H78A34 34 0 0 1 44 156V78A34 34 0 0 1 78 44Z" fill="#E8761A"/>
+<path d="M46 124H154V156C154 178 142 188 122 188H78C58 188 46 178 46 156Z" fill="#FFF0D2"/>
+<path d="M78 44H122A34 34 0 0 1 156 78V156A34 34 0 0 1 122 190H78A34 34 0 0 1 44 156V78A34 34 0 0 1 78 44Z" fill="none" stroke="#4A2412" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 48V62M86 49V58M114 49V58" fill="none" stroke="#9C3F08" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#FFE867" stroke="#4A2412" stroke-width="4"><circle cx="78" cy="88" r="15"/><circle cx="122" cy="88" r="15"/></g>
+<g fill="#2B1308"><ellipse cx="84" cy="90" rx="4" ry="9"/><ellipse cx="128" cy="90" rx="4" ry="9"/></g>
+<path d="M60 72L92 83M108 76L138 66" fill="none" stroke="#4A2412" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 107H105L100 113Z" fill="#D9534A"/>
+<path d="M80 120Q106 134 128 114" fill="none" stroke="#4A2412" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114 123L119 134L124 119Z" fill="#fff" stroke="#4A2412" stroke-width="2" stroke-linejoin="round"/>
+<g fill="#FFF0D2" stroke="#4A2412" stroke-width="4"><ellipse cx="76" cy="190" rx="17" ry="8"/><ellipse cx="124" cy="190" rx="17" ry="8"/></g>
+</svg>
