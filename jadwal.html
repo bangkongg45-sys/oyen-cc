@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jadwal bareng, Oyen CC</title>
+<meta name="description" content="Jadwal main bareng, streaming bareng, dan eval bareng teman-teman Oyen.">
+<meta name="theme-color" content="#ffb95f">
+<link rel="icon" href="oyen.svg">
+<link rel="stylesheet" href="gaya.css?v=3">
+</head>
+<body class="hal-jadwal">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 330 92">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="huruf" stroke="#3a1a0b" stroke-width="24" d="M18 34L20 16L34 26M58 26L70 16L72 34M18 46Q18 28 36 28H54Q72 28 72 46V60Q72 78 54 78H36Q18 78 18 60ZM94 28L111 50L128 28M111 50V78M184 28H150V78H184M150 53H178M206 78V28L240 78V28"/>
+      <path stroke="#fff6e8" stroke-width="12" d="M18 34L20 16L34 26M58 26L70 16L72 34M18 46Q18 28 36 28H54Q72 28 72 46V60Q72 78 54 78H36Q18 78 18 60ZM94 28L111 50L128 28M111 50V78M184 28H150V78H184M150 53H178M206 78V28L240 78V28"/>
+      <path stroke="#3a1a0b" stroke-width="20" d="M290 44A13 13 0 1 0 290 64M320 44A13 13 0 1 0 320 64"/>
+      <path stroke="#ffd34f" stroke-width="9" d="M290 44A13 13 0 1 0 290 64M320 44A13 13 0 1 0 320 64"/>
+    </g>
+  </symbol>
+</svg>
+
+<header class="hero">
+  <nav aria-label="Menu">
+    <a href="./" class="logo" aria-label="Oyen CC, halaman depan"><svg viewBox="0 0 330 92" aria-hidden="true"><use href="#logo"/></svg></a>
+    <a href="./">Aplikasi</a><a href="jadwal.html" aria-current="page">Jadwal</a>
+  </nav>
+  <div class="kepala">
+    <h1>Jadwal bareng</h1>
+    <p>Mabar, streaming bareng, sampai eval bareng. Jamnya otomatis ngikut jam di perangkatmu.</p>
+  </div>
+  <div class="genteng" aria-hidden="true"></div>
+</header>
+
+<main class="band">
+  <div class="dalam">
+    <section id="terdekat" class="terdekat" aria-label="Acara terdekat" hidden></section>
+    <section id="kosong" class="kosong" hidden>
+      <img src="oyen.svg" width="150" height="150" alt="">
+      <div><h2>Belum ada jadwal</h2><p>Oyen nganggur. Kalau sudah ada acara, muncul di sini lengkap sama hitung mundurnya.</p></div>
+    </section>
+    <section id="lainnya" class="lainnya" hidden>
+      <h2>Habis itu</h2>
+      <ul id="daftar"></ul>
+    </section>
+    <noscript><p>Jadwalnya butuh JavaScript. Nyalakan dulu, lalu muat ulang halaman ini.</p></noscript>
+  </div>
+</main>
+
+<footer>
+  <div class="dalam">
+    <svg class="logo" viewBox="0 0 330 92" role="img" aria-label="Oyen CC"><use href="#logo"/></svg>
+    <p>Jadwal bisa berubah. Cek lagi sebelum mulai.</p>
+    <a href="./">Ke halaman depan</a>
+  </div>
+</footer>
+<script src="acara.js"></script>
+<script src="jadwal.js"></script>
+</body>
+</html>
