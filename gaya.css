@@ -112,40 +112,10 @@ footer { background: var(--malam); color: var(--krem); padding: 40px max(5vw, 18
 footer .dalam { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
 footer p { margin: 0; flex: 1 1 260px; } footer a { padding: 12px 0; font-weight: 700; }
 
-/* ===== Halaman jadwal ===== */
-.hal-jadwal { display: flex; flex-direction: column; min-height: 100vh; }
-.hal-jadwal main { flex: 1; }
-.hal-jadwal nav a[aria-current] { background: var(--krem); }
-.kepala { max-width: 1180px; width: min(90vw, 100% - 36px); margin: 0 auto; padding: 34px 0 48px; }
-.kepala p { font-size: 19px; }
-.hal-jadwal [hidden] { display: none; }
-.terdekat { display: grid; grid-template-columns: 1.5fr 1fr; border: var(--garis); border-radius: 24px; overflow: hidden; background: var(--kuning); }
-.rincian { padding: clamp(22px, 4vw, 44px); overflow-wrap: anywhere; }
-.rincian .kapan { font-size: 20px; font-weight: 800; } .rincian .tempat { font-weight: 700; margin-top: 4px; }
-.jenis { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
-.jenis span { padding: 3px 12px; border-radius: 999px; background: var(--malam); color: var(--krem); font-size: 15px; font-weight: 700; }
-.jenis span + span { background: #7cc6c0; color: var(--malam); }
-.kalender { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
-.mundur { display: grid; grid-template-columns: 1fr 1fr; align-content: center; gap: 18px 12px; padding: 28px; background: var(--malam); color: var(--krem); text-align: center; }
-.judul-mundur, .sekarang, .sekarang + span { grid-column: 1 / -1; font-weight: 700; }
-.angka b { display: block; font-size: clamp(40px, 5vw, 60px); line-height: 1; color: var(--kuning); font-variant-numeric: tabular-nums; }
-.sekarang { font-size: 38px; line-height: 1.1; color: var(--kuning); }
-.lainnya { margin-top: 56px; }
-.lainnya ul { list-style: none; margin: 24px 0 0; padding: 0; }
-.lainnya li { display: grid; grid-template-columns: 104px 1fr auto; gap: 24px; align-items: center; padding: 22px 0; border-top: var(--garis); overflow-wrap: anywhere; }
-.lainnya li p { margin-top: 6px; } .lainnya li .jenis { margin: 0 0 8px; } .lainnya .kalender { margin: 0; }
-.tanggal { display: grid; text-align: center; border: var(--garis); border-radius: 16px; padding: 8px 4px; background: var(--senja); font-weight: 700; line-height: 1.2; }
-.tanggal b { font-size: 34px; line-height: 1.1; }
-.kosong { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; } .kosong div { flex: 1 1 260px; }
-
 @media (max-width: 860px) {
-  .terdekat { grid-template-columns: 1fr; }
-  .mundur { grid-template-columns: repeat(4, 1fr); padding: 22px 12px; } .angka b { font-size: 34px; }
-  .lainnya li { grid-template-columns: 92px 1fr; gap: 16px; align-items: start; } .lainnya .kalender { grid-column: 1 / -1; }
-  .kalender .btn { flex: 1 1 125px; padding: 10px; font-size: 16px; }
   .isi, .dua-layar, .unduh, .dua { grid-template-columns: 1fr; }
   .hero nav .logo { flex: 1 0 100%; }
-  .hero nav a:not(.logo):not([aria-current]) { padding-left: 0; }
+  .hero nav a:not(.logo) { padding-left: 0; }
   .kata { padding: 18px 0 20px; }
   .hpnya, .pcnya { padding-inline: max(5vw, 18px) !important; }
   .kampung { height: 48%; }
